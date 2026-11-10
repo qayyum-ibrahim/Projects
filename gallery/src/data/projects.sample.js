@@ -15,6 +15,9 @@ const sampleProjects = [
   { id: 'sample-anim-logo', title: 'Logo Reveal', type: 'Logo Animation', category: 'animations', liveUrl: 'https://example.com' },
   { id: 'sample-anim-ui', title: 'Onboarding Flow', type: 'UI Motion', category: 'animations', liveUrl: 'https://example.com' },
   { id: 'sample-anim-explainer', title: 'Product Explainer', type: 'Motion Graphics', category: 'animations', liveUrl: 'https://example.com' },
+  { id: 'sample-bot-shop', title: 'Corner Shop Bot', type: 'Shop Bot', category: 'bots', liveUrl: 'https://t.me/example' },
+  { id: 'sample-bot-booking', title: 'BookMe Bot', type: 'Booking Bot', category: 'bots', liveUrl: 'https://t.me/example' },
+  { id: 'sample-bot-support', title: 'HelpDesk Bot', type: 'Support Bot', category: 'bots', liveUrl: 'https://t.me/example' },
 ]
 
 export default sampleProjects

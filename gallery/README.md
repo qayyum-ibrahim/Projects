@@ -2,7 +2,7 @@
 
 A small site that shows only my work. Each project is a card with a full-page screenshot that slowly scrolls inside it. Built with Vite, React and React Router. Hosted on Vercel.
 
-Routes: `/` (everything), `/websites`, `/animations`.
+Routes: `/` (everything), `/websites`, `/animations`, `/bots`.
 
 ## Run it locally
 
@@ -34,8 +34,8 @@ All projects live in `src/data/projects.js`. Adding a work means adding one entr
 | `id` | yes | Unique name, lowercase with dashes (for example `harbor-inn`). Also the image file name. |
 | `title` | yes | Project name shown on the card. |
 | `type` | yes | Short label under the title (for example "Ticketing Platform"). |
-| `category` | yes | Exactly `websites` or `animations`. Decides which page shows it. |
-| `liveUrl` | yes | Full link to the live site. Opens in a new tab. |
+| `category` | yes | Exactly `websites`, `animations` or `bots`. Decides which page shows it. |
+| `liveUrl` | yes | Full link to the live site. For a bot, its Telegram link (`https://t.me/...`). Opens in a new tab. |
 
 Cards show in the order of the list.
 
@@ -44,6 +44,28 @@ In Claude Code you can also run:
 ```
 /add-project Title | Type | websites | https://live-url.com
 ```
+
+## Add a bot
+
+Telegram bots use `category: 'bots'` and their `t.me` link:
+
+```js
+{
+  id: 'corner-shop-bot',
+  title: 'Corner Shop Bot',
+  type: 'Shop Bot',
+  category: 'bots',
+  liveUrl: 'https://t.me/corner_shop_bot',
+},
+```
+
+Or in Claude Code:
+
+```
+/add-project Corner Shop Bot | Shop Bot | bots | https://t.me/corner_shop_bot
+```
+
+Bot cards are taller (4:5) because the preview is a phone screen. The button says "Open bot on Telegram". The image works the same way as for websites (see below): a tall phone screenshot of the chat named `<id>`. Without an image the card shows the title with a chat bubble.
 
 ## Add the full-page image
 

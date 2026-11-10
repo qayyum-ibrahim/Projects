@@ -3,7 +3,7 @@
 Claude Code: read this at the start of every session. Update it at the end of every phase.
 
 ## Current status
-- Last completed phase: Phase 7
+- Last completed phase: Phase 8
 - Next phase: none. **Gallery complete.**
 - Live URL: (owner fills in after the first Vercel deploy)
 
@@ -15,6 +15,7 @@ Claude Code: read this at the start of every session. Update it at the end of ev
 - [x] Phase 5: Pages and grid
 - [x] Phase 6: Polish
 - [x] Phase 7: Docs and final check
+- [x] Phase 8: Bots tab
 
 ## Decisions
 (Write each choice you made without asking. One line each, with the phase number.)
@@ -46,6 +47,12 @@ Claude Code: read this at the start of every session. Update it at the end of ev
 - P7: Final check done with `npm run build` + `vite preview` and HTTP requests, not a browser. Client-side rendering was checked through the built bundle.
 - Change (owner request): videos replaced by a full-page screenshot (`imageUrl`) that scrolls down and back up inside the card at 80px/s (`SCROLL_SPEED` in `ProjectCard.jsx`), resting at each end. `videoUrl`/`posterUrl` removed; the 4 old video links were dropped from `projects.js`, so those cards show the colored block until images are added.
 - Change (owner request): images are local, not URLs. Card loads `/images/<id>.jpg`; missing file falls back to the colored block. `npm run images` (`scripts/compress-images.mjs`) uses macOS `sips` (no new package): max 1440px wide, JPEG quality 70, original deleted, finished files listed in `public/images/.compressed` and skipped after that.
+- P8: The brief says "video preview", but the gallery now uses full-page images, so bot cards use the same scrolling image (`/images/<id>.jpg`) at width 100% and pinned to the top (no `object-fit`, it would stop the scroll). Only the card is taller (4 / 5).
+- P8: Chat-bubble fallback is an inline SVG above the title, colored from the card hue (light and dark variants). It sits under the image and shows only when there is no image.
+- P8: Overlay button is `inline-flex` for all cards so the bot icon lines up; aria-label for bots says "Open <title> on Telegram".
+- P8: Page title is now "Qayyum · Websites, Animations & Bots" (also og:title). Meta and og descriptions mention Telegram bots.
+- P8: Sample bots: Corner Shop Bot, BookMe Bot, HelpDesk Bot, all `https://t.me/example`.
+- P8: Widths 360/768/1280 and both themes checked in code (grid unchanged; the bot fallback uses the same hue tokens as the other blocks). No browser screenshots taken.
 
 ## Blockers
 (Write anything that stopped you. Say exactly what the owner must do.)

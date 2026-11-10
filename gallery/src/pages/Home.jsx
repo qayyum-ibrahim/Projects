@@ -9,6 +9,7 @@ const PREVIEW_COUNT = 6
 const sections = [
   { title: 'Websites', category: 'websites', path: '/websites' },
   { title: 'Animations', category: 'animations', path: '/animations' },
+  { title: 'Bots', category: 'bots', path: '/bots' },
 ]
 
 export default function Home() {

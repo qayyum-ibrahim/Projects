@@ -12,8 +12,42 @@ function hueFromId(id) {
 // Scroll speed of the full-page image, in pixels per second.
 const SCROLL_SPEED = 80
 
+// Small paper-plane icon for the Telegram button.
+function PlaneIcon() {
+  return (
+    <svg
+      className="project-card-link-icon"
+      viewBox="0 0 24 24"
+      width="16"
+      height="16"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M22 2 11 13" />
+      <path d="M22 2 15 22l-4-9-9-4 20-7z" />
+    </svg>
+  )
+}
+
+// Chat-bubble shape for the bot fallback block.
+function BubbleIcon() {
+  return (
+    <svg className="project-card-bubble" viewBox="0 0 48 40" aria-hidden="true">
+      <path d="M8 2h32a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H20l-10 7v-7H8a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z" />
+      <circle cx="15" cy="17" r="2.5" />
+      <circle cx="24" cy="17" r="2.5" />
+      <circle cx="33" cy="17" r="2.5" />
+    </svg>
+  )
+}
+
 export default function ProjectCard({ project, headingLevel = 3 }) {
-  const { id, title, type, liveUrl } = project
+  const { id, title, type, category, liveUrl } = project
+  const isBot = category === 'bots'
   // Full-page screenshot, named after the project id (see npm run images).
   const imageUrl = `/images/${id}.jpg`
   const Heading = `h${headingLevel}`
@@ -80,12 +114,13 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
   return (
     <article
       ref={cardRef}
-      className={`project-card${active ? ' is-active' : ''}`}
+      className={`project-card${isBot ? ' is-bot' : ''}${active ? ' is-active' : ''}`}
       style={{ '--hue': hueFromId(id) }}
       onClick={handleClick}
     >
       <div className="project-card-media" aria-hidden="true">
         <div className="project-card-fallback">
+          {isBot && <BubbleIcon />}
           <span>{title}</span>
         </div>
         {showImage && started && (
@@ -118,9 +153,20 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
           href={liveUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`Visit ${title} live site (opens in a new tab)`}
+          aria-label={
+            isBot
+              ? `Open ${title} on Telegram (opens in a new tab)`
+              : `Visit ${title} live site (opens in a new tab)`
+          }
         >
-          Visit live site
+          {isBot ? (
+            <>
+              <PlaneIcon />
+              Open bot on Telegram
+            </>
+          ) : (
+            'Visit live site'
+          )}
         </a>
       </div>
     </article>

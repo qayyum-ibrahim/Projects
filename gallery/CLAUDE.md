@@ -11,12 +11,13 @@ A gallery site that only shows the owner's work. Nothing else.
 - The owner takes the full-page screenshots and puts them in `public/images/`, named with the project slug (`id`). No videos, no image URLs.
 
 ## Routes
-- `/` shows both categories. Each has a heading and a link to its page.
+- `/` shows all three categories. Each has a heading and a link to its page.
 - `/websites` shows only website projects.
 - `/animations` shows only animation projects. Empty state: a "Coming soon" message.
-- A filter bar (All, Websites, Animations) links to `/`, `/websites`, `/animations`.
+- `/bots` shows only Telegram bot projects. Empty state: a "Coming soon" message.
+- A filter bar (All, Websites, Animations, Bots) links to `/`, `/websites`, `/animations`, `/bots`.
 - Unknown route: simple not-found page with a link home.
-- The owner sends `/websites` or `/animations` to different clients. Both must work on direct open and on refresh.
+- The owner sends `/websites`, `/animations` or `/bots` to different clients. All must work on direct open and on refresh.
 
 ## Stack (do not change it)
 - Vite + React + React Router. Plain CSS. No UI library. No Tailwind.
@@ -33,7 +34,7 @@ A gallery site that only shows the owner's work. Nothing else.
 
 ## Data
 - All projects live in `src/data/projects.js`. Adding a work means adding one entry. No other code change.
-- Entry fields: `id`, `title`, `type` (for example "Ticketing Platform"), `category` ("websites" or "animations"), `liveUrl`. The card image is `public/images/<id>.jpg`, found by the `id`.
+- Entry fields: `id`, `title`, `type` (for example "Ticketing Platform"), `category` ("websites", "animations" or "bots"), `liveUrl`. The `liveUrl` of a bot is a `t.me` link (`https://t.me/...`). The card image is `public/images/<id>.jpg`, found by the `id`.
 - Images are compressed with `npm run images` (`scripts/compress-images.mjs`, macOS `sips`): resized to max 1440px wide, saved as `<id>.jpg`, original deleted. Finished files are listed in `public/images/.compressed` and never touched again.
 - No image yet? The card shows a clean colored block with the title. It must still look good.
 - Sample entries for development live in `src/data/projects.sample.js`. They show only when `VITE_SHOW_SAMPLES=true` in `.env.local`. Never show samples in production.

@@ -69,3 +69,14 @@ Goal: the owner knows how to use the site.
 - [ ] Run a final check of every route on a production build (`npm run build` then `npm run preview`). Note results in `PROGRESS.md`.
 - [ ] Mark the project as "Gallery complete" in `PROGRESS.md`.
 - [ ] Build, commit, push.
+
+## Phase 8: Bots tab
+Goal: the gallery has a third category, `bots`, for Telegram bots.
+- [x] `/bots` route with "Coming soon" empty state. "Bots" in the filter bar. Third "Bots" section on `/` with a "View all" link.
+- [x] Bot cards are taller (`aspect-ratio: 4 / 5`) and use the same image logic as the other cards.
+- [x] Bot overlay button: "Open bot on Telegram" with a paper-plane icon. `liveUrl` is a `https://t.me/` link, opens in a new tab.
+- [x] Bot fallback block: title with a chat-bubble shape, both themes.
+- [x] 3 sample bots in `projects.sample.js`.
+- [x] Page title and meta description mention bots.
+- [x] `/add-project` accepts `bots` and checks the `t.me` link. `CLAUDE.md` and `README.md` updated.
+- [x] Build, commit, push.

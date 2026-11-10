@@ -5,6 +5,7 @@ const links = [
   { to: '/', label: 'All', end: true },
   { to: '/websites', label: 'Websites' },
   { to: '/animations', label: 'Animations' },
+  { to: '/bots', label: 'Bots' },
 ]
 
 export default function FilterBar() {

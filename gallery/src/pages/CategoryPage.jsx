@@ -2,7 +2,7 @@ import ProjectGrid from '../components/ProjectGrid.jsx'
 import { getProjects } from '../data/getProjects.js'
 import './pages.css'
 
-// Shared layout for /websites and /animations.
+// Shared layout for /websites, /animations and /bots.
 export default function CategoryPage({ title, category }) {
   return (
     <div className="page">
