@@ -6,15 +6,28 @@
 
 .filter-bar-list {
   display: flex;
-  flex-wrap: wrap;
   gap: 8px;
-  margin: 0;
-  padding: 0;
+  /* One line; scrolls sideways to the screen edge on narrow phones.
+     Padding keeps focus rings visible. */
+  margin: -4px -16px;
+  padding: 4px 16px;
   list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.filter-bar-list::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-bar-list > li {
+  flex-shrink: 0;
 }
 
 .filter-bar-link {
   display: inline-block;
+  white-space: nowrap;
   padding: 8px 16px;
   font-size: 0.9375rem;
   font-weight: 500;
@@ -47,6 +60,11 @@
 @media (min-width: 768px) {
   .filter-bar {
     padding: 24px 32px 0;
+  }
+
+  .filter-bar-list {
+    margin: -4px;
+    padding: 4px;
   }
 }
 

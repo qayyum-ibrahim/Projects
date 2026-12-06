@@ -1,48 +1,34 @@
 # Start here (for you, not for Claude Code)
 
 ## What is in this folder
-- `SITES.md`: the master list of all 13 sites, their status and live links.
-- `BRIEFS.md`: the design brief for each site (name, colors, fonts, pages, features, images).
-- `_template/`: the instruction files every new site starts from.
-- `.claude/commands/`: two commands that work when you start Claude Code in THIS folder.
+- Trackers: `SITES.md` (13 websites), `BOTS.md` (10 Telegram bots), `APPS.md` (10 app design showcases).
+- Briefs: `BRIEFS.md`, `BOT-BRIEFS.md`, `APP-BRIEFS.md`. Templates: `_template/`, `_template-bot/`, `_template-app/`.
+- `gallery/`: the gallery site (tabs: Websites, Apps, Bots, Animations).
+- `scripts/`: `screenshot.mjs` (gallery card images) and `check-site.mjs` (checks used by the reviewers).
 
 ## One-time setup
-1. Unzip this into your `projects` folder, next to the `gallery` folder.
-   You should have `projects/gallery` and the new files in `projects/` itself.
-   If the unzip makes a second `projects` folder inside, move its contents up one level.
-2. Open a terminal in `projects` and run: `claude`
+- GitHub CLI logged in: `gh auth status`.
+- Vercel CLI logged in as `qayyumworks`: `vercel whoami`. If not, run `vercel login`.
+- In this folder, `npm install` once (Playwright for screenshots).
 
-## Start a new site (example: restaurant)
-1. In `projects`, start Claude Code and type: `/new-site restaurant`
-   It makes the folder `site-restaurant` with all instruction files filled in, and a first local commit.
-2. Create an empty GitHub repo called `site-restaurant` (no README).
-3. In a terminal:
-   - `cd site-restaurant`
-   - `git remote add origin <your-repo-url>`
-   - `git push -u origin main`
-4. On Vercel: Add New > Project, import `site-restaurant`, pick the Vite preset.
-   (Do this before the first phase finishes, so the first push already deploys.)
-5. Still in `site-restaurant`, start Claude Code: `claude`
-6. Type `/next-phase`. When a phase ends, it commits and pushes. Start a fresh session and type `/next-phase` again.
-   (Do not use `/continue`. It is a built-in Claude Code command.)
+## The one command
+Start `claude` in `projects` and type one of:
+- `/build site <slug>`: for example `/build site business`
+- `/build app <slug>`: for example `/build app savings`
+- `/build bot <slug>`: for example `/build bot shop`
+- `/build <kind> all`: every unfinished row of that tracker, one after another.
 
-## Images
-- Claude Code cannot make or download photos. Each brief lists the image file names the site expects.
-- For each site there is a prompt file in `image-prompts/` (for example `image-prompts/restaurant.md`). Paste its prompts into ChatGPT, save the images as JPG with the exact file names. `/new-site` also copies the file into the site folder as `IMAGE-PROMPTS.md`.
-- Put your images in `site-<name>/public/images/` with those exact names. Any image that is missing shows a styled placeholder, so the site still works.
-- You can add images at any time. The site picks them up on the next push.
+It does all of this by itself: creates the folder from the template and brief, creates the private GitHub repo, creates and links the Vercel project, builds every phase (an Opus builder writes it, a Sonnet reviewer checks it with screenshots, the builder fixes what the reviewer finds), commits and pushes, checks the live site, takes the full-page screenshot, adds the card to the gallery, marks the tracker done and pushes the gallery.
 
-## When a site is finished
-1. Back in `projects`, start Claude Code and type: `/site-done restaurant https://your-live-link`
-   It updates `SITES.md` and prints the exact `/add-project` line for the gallery.
-2. Open Claude Code in `projects/gallery` and paste that line.
-3. Take a full-page screenshot of the site (Chrome DevTools > Cmd+Shift+P > "Capture full size screenshot", about 1440px wide).
-   Name it after the gallery id (the fictional name in lowercase with dashes, for example `kora-goods.png`) and put it in `gallery/public/images/`.
-   In `projects/gallery` run `npm run images`, then commit and push. The script compresses it to `<id>.jpg` and deletes the original.
-   You can do this at any time. Without an image the card shows a colored block. The gallery no longer uses videos.
+If it stops (a blocker, a closed session, a limit), type the same command again. It picks up where it stopped.
+On a finished project, the same command takes a new card screenshot (use this after you add real photos).
+
+## What only you can do
+- **Site photos.** Each site's `IMAGE-PROMPTS.md` has the prompts. Save the images with the exact file names in `site-<slug>/public/images/`, commit and push in that folder, then run `/build site <slug>` again to refresh the gallery card. Sites look fine without photos (styled placeholders).
+- **Bots.** `/build bot <slug>` builds and tests the bot, then stops with your steps: make the tokens in @BotFather (never paste a token into Claude Code), create the service on Render or Railway with the env variables, set up BotFather from `docs/BOTFATHER.md`, test with `docs/TEST-CHECKLIST.md`. Then run `/build bot <slug> https://t.me/<bot_username>` to add it to the gallery. The card is a drawn chat screen, so no screen recording is needed.
+- **Vercel and GitHub.** If the Vercel GitHub app cannot see a new repo, `/build` deploys with the CLI instead and tells you. You can connect GitHub in the Vercel dashboard later, so pushes deploy by themselves.
 
 ## Notes
-- Every site is a fictional demo brand with fake data. The footer says so. This keeps the sites honest.
-- If a command does not show up, you started Claude Code in the wrong folder.
-  `/new-site` and `/site-done` work in `projects`. `/next-phase` works inside a `site-` folder.
-- The file `.claude/settings.json` lets Claude Code run npm and git commands without asking. If it still asks, choose "always allow".
+- Every demo is a fictional brand with fake data, and says so in its footer (bots: in `/start`; apps: "Design concept").
+- `/next-phase` still works inside a project folder as a manual fallback.
+- macOS 12 cannot download new Playwright browsers. The scripts use your installed Chrome.

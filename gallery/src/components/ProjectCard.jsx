@@ -48,6 +48,7 @@ function BubbleIcon() {
 export default function ProjectCard({ project, headingLevel = 3 }) {
   const { id, title, type, category, liveUrl } = project
   const isBot = category === 'bots'
+  const isApp = category === 'apps'
   // Full-page screenshot, named after the project id (see npm run images).
   const imageUrl = `/images/${id}.jpg`
   const Heading = `h${headingLevel}`
@@ -156,7 +157,9 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
           aria-label={
             isBot
               ? `Open ${title} on Telegram (opens in a new tab)`
-              : `Visit ${title} live site (opens in a new tab)`
+              : isApp
+                ? `View ${title} design (opens in a new tab)`
+                : `Visit ${title} live site (opens in a new tab)`
           }
         >
           {isBot ? (
@@ -164,6 +167,8 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
               <PlaneIcon />
               Open bot on Telegram
             </>
+          ) : isApp ? (
+            'View design'
           ) : (
             'Visit live site'
           )}

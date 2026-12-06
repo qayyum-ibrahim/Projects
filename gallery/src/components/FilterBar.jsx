@@ -4,8 +4,9 @@ import './FilterBar.css'
 const links = [
   { to: '/', label: 'All', end: true },
   { to: '/websites', label: 'Websites' },
-  { to: '/animations', label: 'Animations' },
+  { to: '/apps', label: 'Apps' },
   { to: '/bots', label: 'Bots' },
+  { to: '/animations', label: 'Animations' },
 ]
 
 export default function FilterBar() {

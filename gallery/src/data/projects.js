@@ -1,5 +1,5 @@
 // Real projects. Add one entry per work. Newest first.
-// Fields: id, title, type, category ('websites' | 'animations'), liveUrl,
+// Fields: id, title, type, category ('websites' | 'apps' | 'animations' | 'bots'), liveUrl,
 // The card image is public/images/<id>.jpg (run `npm run images` after adding one).
 const projects = [
   // Hidden until its full-page image is ready (public/images/univibe.jpg).

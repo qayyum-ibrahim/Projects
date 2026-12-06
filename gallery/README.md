@@ -2,7 +2,7 @@
 
 A small site that shows only my work. Each project is a card with a full-page screenshot that slowly scrolls inside it. Built with Vite, React and React Router. Hosted on Vercel.
 
-Routes: `/` (everything), `/websites`, `/animations`, `/bots`.
+Routes: `/` (everything), `/websites`, `/apps`, `/animations`, `/bots`.
 
 ## Run it locally
 
@@ -34,8 +34,8 @@ All projects live in `src/data/projects.js`. Adding a work means adding one entr
 | `id` | yes | Unique name, lowercase with dashes (for example `harbor-inn`). Also the image file name. |
 | `title` | yes | Project name shown on the card. |
 | `type` | yes | Short label under the title (for example "Ticketing Platform"). |
-| `category` | yes | Exactly `websites`, `animations` or `bots`. Decides which page shows it. |
-| `liveUrl` | yes | Full link to the live site. For a bot, its Telegram link (`https://t.me/...`). Opens in a new tab. |
+| `category` | yes | Exactly `websites`, `apps`, `animations` or `bots`. Decides which page shows it. |
+| `liveUrl` | yes | Full link to the live site. For an app, its showcase page. For a bot, its Telegram link (`https://t.me/...`). Opens in a new tab. |
 
 Cards show in the order of the list.
 
@@ -44,6 +44,28 @@ In Claude Code you can also run:
 ```
 /add-project Title | Type | websites | https://live-url.com
 ```
+
+## Add an app
+
+App designs use `category: 'apps'`. The `liveUrl` is the app's showcase page: one long page that shows the app screens in device frames.
+
+```js
+{
+  id: 'stride',
+  title: 'Stride',
+  type: 'Fitness App',
+  category: 'apps',
+  liveUrl: 'https://example.com/stride',
+},
+```
+
+Or in Claude Code:
+
+```
+/add-project Stride | Fitness App | apps | https://example.com/stride
+```
+
+App cards look like website cards (16:10) and the button says "View design". The image is a full-page screenshot of the showcase page named `<id>`, added the same way as for websites (see below).
 
 ## Add a bot
 
@@ -99,5 +121,5 @@ export function getProjects(category) {
 
 - Vercel watches the `main` branch on GitHub. Every push to `main` builds and goes live in about a minute.
 - The git repo root is the `projects` folder, so in Vercel the Root Directory must be `gallery`. Framework preset: Vite.
-- `vercel.json` sends every path to `index.html`, so `/websites` and `/animations` work on direct open and on refresh.
+- `vercel.json` sends every path to `index.html`, so `/websites`, `/apps`, `/animations` and `/bots` work on direct open and on refresh.
 - Always run `npm run build` before pushing. A broken build does not deploy, and the site stays on the last good version.

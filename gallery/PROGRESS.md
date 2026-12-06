@@ -3,7 +3,7 @@
 Claude Code: read this at the start of every session. Update it at the end of every phase.
 
 ## Current status
-- Last completed phase: Phase 8
+- Last completed phase: Phase 9
 - Next phase: none. **Gallery complete.**
 - Live URL: (owner fills in after the first Vercel deploy)
 
@@ -16,6 +16,7 @@ Claude Code: read this at the start of every session. Update it at the end of ev
 - [x] Phase 6: Polish
 - [x] Phase 7: Docs and final check
 - [x] Phase 8: Bots tab
+- [x] Phase 9: Apps tab
 
 ## Decisions
 (Write each choice you made without asking. One line each, with the phase number.)
@@ -53,6 +54,12 @@ Claude Code: read this at the start of every session. Update it at the end of ev
 - P8: Page title is now "Qayyum · Websites, Animations & Bots" (also og:title). Meta and og descriptions mention Telegram bots.
 - P8: Sample bots: Corner Shop Bot, BookMe Bot, HelpDesk Bot, all `https://t.me/example`.
 - P8: Widths 360/768/1280 and both themes checked in code (grid unchanged; the bot fallback uses the same hue tokens as the other blocks). No browser screenshots taken.
+- P9: Apps reuse the website card as-is (16:10, plain title fallback); only the button changes to "View design" (aria-label "View <title> design (opens in a new tab)").
+- P9: Home order is Websites, Apps, Animations, Bots (Apps placed after Websites as the brief says); filter bar order is All, Websites, Apps, Bots, Animations as the brief says.
+- P9: Filter bar no longer wraps: one line, `overflow-x: auto` with a hidden scrollbar; on phones the scroller runs to the screen edge. Fits on one line from 768px up.
+- P9: Sample apps: Stride (Fitness App), Kobo Wallet (Banking App), Chowtime (Food Delivery App), all `https://example.com`.
+- P9: Page title is now "Qayyum · Websites, Apps, Animations & Bots"; descriptions say "websites, app designs, animations and Telegram bots".
+- P9: Checked in a real browser (Playwright) on a samples build: `/`, `/apps`, `/websites`, `/bots` at 360/768/1280, both themes, no console errors, no sideways overflow, overlay tap/hover shows "View design". Samples need a dev-mode build (`NODE_ENV=development vite build --mode development`) because `getProjects` also checks `import.meta.env.DEV`.
 
 ## Blockers
 (Write anything that stopped you. Say exactly what the owner must do.)

@@ -11,13 +11,14 @@ A gallery site that only shows the owner's work. Nothing else.
 - The owner takes the full-page screenshots and puts them in `public/images/`, named with the project slug (`id`). No videos, no image URLs.
 
 ## Routes
-- `/` shows all three categories. Each has a heading and a link to its page.
+- `/` shows all four categories (Websites, Apps, Animations, Bots). Each has a heading and a link to its page.
 - `/websites` shows only website projects.
+- `/apps` shows only app design projects. Empty state: a "Coming soon" message.
 - `/animations` shows only animation projects. Empty state: a "Coming soon" message.
 - `/bots` shows only Telegram bot projects. Empty state: a "Coming soon" message.
-- A filter bar (All, Websites, Animations, Bots) links to `/`, `/websites`, `/animations`, `/bots`.
+- A filter bar (All, Websites, Apps, Bots, Animations) links to `/`, `/websites`, `/apps`, `/bots`, `/animations`. On narrow phones it stays on one line and scrolls sideways.
 - Unknown route: simple not-found page with a link home.
-- The owner sends `/websites`, `/animations` or `/bots` to different clients. All must work on direct open and on refresh.
+- The owner sends `/websites`, `/apps`, `/animations` or `/bots` to different clients. All must work on direct open and on refresh.
 
 ## Stack (do not change it)
 - Vite + React + React Router. Plain CSS. No UI library. No Tailwind.
@@ -34,7 +35,7 @@ A gallery site that only shows the owner's work. Nothing else.
 
 ## Data
 - All projects live in `src/data/projects.js`. Adding a work means adding one entry. No other code change.
-- Entry fields: `id`, `title`, `type` (for example "Ticketing Platform"), `category` ("websites", "animations" or "bots"), `liveUrl`. The `liveUrl` of a bot is a `t.me` link (`https://t.me/...`). The card image is `public/images/<id>.jpg`, found by the `id`.
+- Entry fields: `id`, `title`, `type` (for example "Ticketing Platform"), `category` ("websites", "apps", "animations" or "bots"), `liveUrl`. The `liveUrl` of a bot is a `t.me` link (`https://t.me/...`). The `liveUrl` of an app is its showcase page (one long page with the app screens in device frames). The card image is `public/images/<id>.jpg`, found by the `id`.
 - Images are compressed with `npm run images` (`scripts/compress-images.mjs`, macOS `sips`): resized to max 1440px wide, saved as `<id>.jpg`, original deleted. Finished files are listed in `public/images/.compressed` and never touched again.
 - No image yet? The card shows a clean colored block with the title. It must still look good.
 - Sample entries for development live in `src/data/projects.sample.js`. They show only when `VITE_SHOW_SAMPLES=true` in `.env.local`. Never show samples in production.
@@ -46,6 +47,7 @@ A gallery site that only shows the owner's work. Nothing else.
 - Respect `prefers-reduced-motion`: show the top of the image, no scroll.
 - The overlay must work with the keyboard (focus shows it) and with touch (tap shows it, tap outside hides it).
 - The live link opens in a new tab with `rel="noopener noreferrer"`.
+- Button text: websites "Visit live site", apps "View design", bots "Open bot on Telegram". App cards are the same as website cards (16:10, same image logic); bot cards are taller (4:5).
 
 ## Design
 - Minimal. The work is the focus. Clean grid: 1 column on phones, 2 on tablets, 3 on desktop.

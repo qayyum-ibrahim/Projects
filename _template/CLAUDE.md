@@ -15,6 +15,12 @@ One of 13 demo websites for the owner's portfolio. It will appear in the owner's
 - Never use real brand names, real logos, real people or real phone numbers. Use `.example` email domains and `+234 800 000 0000` style phone numbers.
 - Put a small line in the footer: "Demo project. This is not a real business."
 
+## Credit and ownership
+- Footer, bottom row, on every page: `© <current year> Designed & built by Ibrahim Qayyum. All rights reserved.` Keep it visible and readable (muted color is fine, not hidden or tiny).
+- `index.html`: add `<meta name="author" content="Ibrahim Qayyum">` and an HTML comment at the top: `<!-- Designed & built by Ibrahim Qayyum. All rights reserved. -->`.
+- Add a `LICENSE` file at the root: "Copyright (c) <current year> Ibrahim Qayyum. All rights reserved. This code and design may not be copied, modified, redistributed or used for any purpose without written permission." Do not add an open-source license.
+- In `package.json`, set `"author": "Ibrahim Qayyum"` and `"license": "UNLICENSED"`, and `"private": true`.
+
 ## Stack (do not change it)
 - Vite + React + React Router. Plain JavaScript. Plain CSS with CSS variables. No UI library. No Tailwind.
 - Allowed packages: `react`, `react-dom`, `react-router-dom`, the `@fontsource/*` font packages named in `BRIEF.md`, and what `npm create vite@latest` (React, JavaScript) installs. Nothing else. If you think you need another package, do not install it. Write it under Blockers in `PROGRESS.md` and stop.
@@ -31,7 +37,16 @@ One of 13 demo websites for the owner's portfolio. It will appear in the owner's
 - Follow the Mood, Colors and Fonts in `BRIEF.md` closely. This site must not look like the owner's other demo sites.
 - Strong type hierarchy, generous spacing, a clear grid, one accent color used with care.
 - Mobile first. Test the layout at 360px, 768px, 1280px and 1920px.
-- Header: sticky, with a mobile menu that opens and closes with keyboard and touch.
+- Header: sticky, with a mobile menu that opens and closes with keyboard and touch. See "Mobile menu rules".
+
+## Mobile menu rules (this breaks often, check it every time)
+- The toggle is a real `<button>` with `aria-expanded` and `aria-controls`. Its tap area is at least 44x44px and nothing covers it.
+- The open menu is fully visible above all page content: correct `z-index`, not clipped by `overflow: hidden` on the header or a parent.
+- Do not put `backdrop-filter`, `filter` or `transform` on an element that contains a `position: fixed` menu. It traps the menu inside the header. Put the blur on a pseudo-element or render the menu outside that element.
+- Use `100dvh` (not `100vh`) for a full-height panel, and let it scroll if the links do not fit.
+- The menu closes on: toggle tap, link tap, route change, `Escape`, and resizing to desktop. Lock page scroll while it is open and unlock it on close.
+- The hamburger hides and the desktop nav shows at the same breakpoint, with no width where both or neither show.
+- Before marking a phase that touches the header as done, test the menu at 360px and 768px: open, scroll, tap a link, open again, close with `Escape`. Fix every problem first.
 - Animations: small and smooth (fade, slide, hover). Respect `prefers-reduced-motion`.
 - Accessibility: visible focus styles, real buttons and links, labels on form fields, good contrast, one `h1` per page, alt text.
 - SEO basics: page `<title>` per route, meta description, Open Graph title and description, inline SVG favicon.

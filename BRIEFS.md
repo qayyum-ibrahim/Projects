@@ -1,6 +1,6 @@
 # Design briefs
 
-One section per site. `/new-site <slug>` copies the section whose heading is `## <slug>` into the new site's `CLAUDE.md`.
+One section per site. `/build site <slug>` copies the section whose heading is `## <slug>` into the new site's `BRIEF.md`.
 Fonts are `@fontsource` packages. If a package name does not exist on npm, pick the closest font and log it in Decisions.
 All content is fictional. Prices are in naira (₦).
 

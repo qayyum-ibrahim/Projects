@@ -28,3 +28,6 @@ videos
 
 # Each demo site is its own repo
 site-*/
+_hattie-photos/
+app-*/
+bot-*/

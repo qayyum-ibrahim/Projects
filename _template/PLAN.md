@@ -19,7 +19,9 @@ Goal: an empty but styled shell is live on Vercel.
 - [ ] Add `vercel.json` (rewrite all paths to `/index.html`) and a `.gitignore` (`node_modules`, `dist`, `.env*`).
 - [ ] Add the inline SVG favicon, meta description and Open Graph tags to `index.html`.
 - [ ] Create `src/styles/tokens.css` with the brand colors, fonts, spacing scale, radius and shadow from the brief. Create `src/styles/base.css` with the reset and global type styles.
-- [ ] Build shared components: `Header` (sticky, mobile menu), `Footer` (with the demo line), `Img` (with fallback), `Button`, `Section`, `PageTitle` (sets document title).
+- [ ] Add the credit and ownership items from `CLAUDE.md`: `LICENSE`, `package.json` author/license, author meta and comment in `index.html`.
+- [ ] Build shared components: `Header` (sticky, mobile menu), `Footer` (with the demo line and the credit line), `Img` (with fallback), `Button`, `Section`, `PageTitle` (sets document title).
+- [ ] Test the mobile menu against every item in "Mobile menu rules" in `CLAUDE.md`, at 360px and 768px. Fix it before moving on.
 - [ ] Set up routes for every page in the brief. Each page shows only its name for now.
 - [ ] Write the Phase 3 / Phase 4 page split under Decisions.
 - [ ] Build, commit, push.
@@ -46,11 +48,13 @@ Goal: every route has real content.
 ## Phase 5: Polish and hand-off
 Goal: it feels finished and the owner can add it to the gallery.
 - [ ] Check every page at 360px, 768px, 1280px and 1920px. Fix problems.
+- [ ] Re-test the mobile menu on every route against "Mobile menu rules" in `CLAUDE.md`.
 - [ ] Check keyboard use, focus styles, headings, labels, contrast and alt text.
 - [ ] Check page titles, meta tags and the favicon on every route.
+- [ ] Check the credit line shows in the footer on every route and `LICENSE` exists.
 - [ ] Check there is no broken link, no console error and no layout shift when images are missing.
 - [ ] Run `npm run build` then `npm run preview` and check every route.
 - [ ] Write `README.md`: how to run, how to add real photos (file names from Images in the brief), how to edit the content files.
-- [ ] In `PROGRESS.md` under Notes, write: "Owner: run `/site-done <slug> <live url>` in the projects folder."
+- [ ] In `PROGRESS.md` under Notes, write: "Done. `/build site <slug>` finishes the live check and the gallery."
 - [ ] Mark the site as "Site complete" in `PROGRESS.md`.
 - [ ] Build, commit, push.

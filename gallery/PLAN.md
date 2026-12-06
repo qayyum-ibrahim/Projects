@@ -80,3 +80,15 @@ Goal: the gallery has a third category, `bots`, for Telegram bots.
 - [x] Page title and meta description mention bots.
 - [x] `/add-project` accepts `bots` and checks the `t.me` link. `CLAUDE.md` and `README.md` updated.
 - [x] Build, commit, push.
+
+## Phase 9: Apps tab
+Goal: the gallery has a fourth category, `apps`, for app design showcases. An app's `liveUrl` is its showcase page.
+- [x] `/apps` route with "Coming soon" empty state. Works on direct open and refresh.
+- [x] Filter bar: All, Websites, Apps, Bots, Animations. One line, scrolls cleanly at 360px.
+- [x] "Apps" section on `/` after Websites, with a "View all" link.
+- [x] App cards use the website card (16:10, same image, scroll and fallback logic).
+- [x] App overlay button: "View design", new tab, `rel="noopener noreferrer"`.
+- [x] 3 sample apps in `projects.sample.js`.
+- [x] Page title and meta description mention apps.
+- [x] `/add-project` accepts `apps`. `CLAUDE.md` and `README.md` updated.
+- [x] Checked at 360/768/1280 in both themes. `npm run build` passes.
