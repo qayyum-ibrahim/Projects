@@ -87,6 +87,7 @@ If the link was given, write it on the live line of `PROGRESS.md` and in the "Bo
 3. **Gallery entry.** In `gallery/src/data/projects.js` follow steps 1, 2, 3, 4, 5 and 7 of `gallery/.claude/commands/add-project.md`: title = fictional name, type = Type column, category from the Kinds table, the live URL, and `id` = the gallery id (the image name). If the entry exists (same live URL or id), update it. Do not run its steps 8 and 9; you commit below.
 4. **Trackers.** In the tracker row set status `done`, the live URL or bot link, and "In gallery" `yes`.
 5. **Commit** in `projects` (the gallery is part of this repo): `git add gallery/src/data/projects.js gallery/public/images <tracker file>`, commit `add project: <Fictional name>` (refresh: `update image: <Fictional name>`), then `git push origin main`.
+6. **Hattie Blake portfolio** (`hattie-portfolio/`, its own repo): copy `gallery/public/images/<id>.jpg` to `hattie-portfolio/public/work/<id>.jpg`, and add or update the same entry (same fields) in `hattie-portfolio/src/data/projects.js`. Run `npm run build` there, commit `add project: <Fictional name>` (refresh: `update image: <Fictional name>`) and `git push origin main`. If git is not connected to Vercel for it, run `vercel deploy --prod --yes --scope <scope>` there.
 
 ## Step 6: Reply
 At most 6 lines: the name, the live URL or bot link, the phases built, review rounds that found problems, anything still open (missing photos with file names, git not connected, open review items), and the next row in the tracker.

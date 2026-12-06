@@ -7,6 +7,8 @@ This folder holds the owner's portfolio work.
 - Gallery cards use a full-page screenshot: `gallery/public/images/<gallery id>.jpg`, made by `scripts/screenshot.mjs` and compressed with `npm run images` inside `gallery/`.
 - `scripts/screenshot.mjs` (card image) and `scripts/check-site.mjs` (QA: status, console errors, overflow, screenshots) use Playwright with the installed Chrome (`scripts/browser.mjs`). macOS 12 cannot download new Playwright browsers.
 
+- `hattie-portfolio/` is a second portfolio (own private repo and Vercel project) fronted by Hattie Blake, the studio's AI-generated brand character. It shows the same projects as the gallery; `/build` adds each new one there too. Its disclosure lines ("Hattie Blake is our studio's AI-generated character") must stay plainly visible. Never remove, hide or shrink them.
+
 ## Accounts
 - GitHub: `qayyum-ibrahim` (`gh`).
 - Vercel: `qayyumworks`. New sites and apps go to this account. The first 7 sites stay where they are.
