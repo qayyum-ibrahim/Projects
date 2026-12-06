@@ -25,7 +25,7 @@ Take the tracker rows in order whose status is not `done`, and run the steps bel
 ## Step 0: Checks
 1. The kind is one of the three. The slug matches a tracker row. The briefs file has a heading exactly `## <slug>`. If not, say what is wrong in one sentence and stop.
 2. `gh auth status` works. If not: tell the owner to run `! gh auth login`, and stop.
-3. Sites and apps: `vercel whoami` prints the Vercel account named under "Accounts" in `CLAUDE.md`. If not: tell the owner to run `! vercel login` and sign in as that account, then run this command again. Stop. Find the scope with `vercel teams list`: the team whose slug starts with the account name, else the account name. Use `--scope <scope>` on every `vercel` command.
+3. Sites and apps: `vercel whoami` prints the Vercel account named under "Accounts" in `CLAUDE.md`. If not: tell the owner to run `! vercel login` and sign in as that account, then run this command again. Stop. Find the scope with `vercel teams list`: if there is one team, use its id; else the team whose slug starts with the account name. Use `--scope <scope>` on every `vercel` command.
 4. If the row is `done` and "In gallery" is `yes`: this is a refresh. Go to Step 5.
 
 ## Step 1: Setup (when `<F>/.git` does not exist)
