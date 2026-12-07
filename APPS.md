@@ -5,7 +5,7 @@ Each app is a one-page design showcase (screens drawn in HTML/CSS inside device 
 
 | # | Slug | Fictional name | Type | Status | Live URL | In gallery |
 |---|------|----------------|------|--------|----------|------------|
-| 1 | savings | CirclePot | Savings App | in progress | | no |
+| 1 | savings | CirclePot | Savings App | done | https://app-savings-nu.vercel.app/ | yes |
 | 2 | food | Bukka Run | Food Delivery App | not started | | no |
 | 3 | artisans | OgaFix | Home Services App | not started | | no |
 | 4 | power | LightDey | Power Tracker App | not started | | no |

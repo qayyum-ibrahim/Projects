@@ -73,6 +73,13 @@ const projects = [
     category: 'websites',
     liveUrl: 'https://site-portfolio-eta-five.vercel.app/',
   },
+  {
+    id: 'circlepot',
+    title: 'CirclePot',
+    type: 'Savings App',
+    category: 'apps',
+    liveUrl: 'https://app-savings-nu.vercel.app/',
+  },
 ]
 
 export default projects
