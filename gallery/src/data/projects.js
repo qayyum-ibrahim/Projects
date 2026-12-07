@@ -59,6 +59,13 @@ const projects = [
     category: 'websites',
     liveUrl: 'https://site-membership.vercel.app/',
   },
+  {
+    id: 'northbridge-advisory',
+    title: 'Northbridge Advisory',
+    type: 'Business Website',
+    category: 'websites',
+    liveUrl: 'https://site-business-pi.vercel.app/',
+  },
 ]
 
 export default projects
