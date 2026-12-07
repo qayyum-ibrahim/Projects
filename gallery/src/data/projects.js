@@ -66,6 +66,13 @@ const projects = [
     category: 'websites',
     liveUrl: 'https://site-business-pi.vercel.app/',
   },
+  {
+    id: 'lena-hartmann',
+    title: 'Lena Hartmann',
+    type: 'Portfolio Website',
+    category: 'websites',
+    liveUrl: 'https://site-portfolio-eta-five.vercel.app/',
+  },
 ]
 
 export default projects

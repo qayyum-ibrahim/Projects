@@ -14,7 +14,7 @@ All brands, people, addresses and prices are fictional demo content.
 | 6 | booking | Halo Studio | Booking Website | done | https://site-booking-iota.vercel.app/ | yes |
 | 7 | membership | Pulse Fitness Club | Membership Website | done | https://site-membership.vercel.app/ | yes |
 | 8 | business | Northbridge Advisory | Business Website | done | https://site-business-pi.vercel.app/ | yes |
-| 9 | portfolio | Lena Hartmann | Portfolio Website | in progress | | no |
+| 9 | portfolio | Lena Hartmann | Portfolio Website | done | https://site-portfolio-eta-five.vercel.app/ | yes |
 | 10 | blog | The Margin Notes | Blog Website | not started | | no |
 | 11 | entertainment | Reelhouse | Entertainment Website | not started | | no |
 | 12 | personal | Jonas Keller | Personal Website | not started | | no |
