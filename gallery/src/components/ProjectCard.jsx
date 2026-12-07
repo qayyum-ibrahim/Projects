@@ -158,7 +158,7 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
             isBot
               ? `Open ${title} on Telegram (opens in a new tab)`
               : isApp
-                ? `View ${title} design (opens in a new tab)`
+                ? `View ${title} app (opens in a new tab)`
                 : `Visit ${title} live site (opens in a new tab)`
           }
         >
@@ -168,7 +168,7 @@ export default function ProjectCard({ project, headingLevel = 3 }) {
               Open bot on Telegram
             </>
           ) : isApp ? (
-            'View design'
+            'View app'
           ) : (
             'Visit live site'
           )}
