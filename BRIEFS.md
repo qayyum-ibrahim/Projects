@@ -2,7 +2,7 @@
 
 One section per site. `/build site <slug>` copies the section whose heading is `## <slug>` into the new site's `BRIEF.md`.
 Fonts are `@fontsource` packages. If a package name does not exist on npm, pick the closest font and log it in Decisions.
-All content is fictional. Prices are in naira (₦).
+All content is fictional. Each brief has a **Country:** line. Use that country's currency, address style, phone format, spelling (US or UK English) and names. Prices are in that currency (Nigeria: naira ₦). Briefs without a Country line are set in Nigeria.
 
 ## restaurant
 **Name:** Saffron & Smoke. A modern West African grill restaurant, fictional, in Lagos.
@@ -126,7 +126,8 @@ All content is fictional. Prices are in naira (₦).
 **Fixed content:** `IMAGE-PROMPTS.md` in this site folder has a "Fixed content" section. Use those exact names, order, categories and genres in the data files, so the images match.
 
 ## portfolio
-**Name:** Ada Okoro. A product designer, fictional.
+**Name:** Lena Hartmann. A product designer, fictional.
+**Country:** Germany (Berlin). Prices in euro (€), British English spelling, German-style names and addresses.
 **Mood:** dark, minimal, confident. Big type, lots of space, one lime accent.
 **Colors:** background #0b0b0c, surface #151517, text #ededed, muted #9a9aa0, accent lime #c8f169.
 **Fonts:** `@fontsource/space-grotesk` (headings), `@fontsource/dm-sans` (body).
@@ -142,6 +143,7 @@ All content is fictional. Prices are in naira (₦).
 
 ## blog
 **Name:** The Margin Notes. A blog about work, design and ideas, fictional.
+**Country:** United States (Portland, Oregon). US English spelling, prices in US dollars ($).
 **Mood:** editorial and quiet. Great typography, generous line height, paper-like background.
 **Colors:** background #fbfaf7, surface #ffffff, text #1c1c1c, muted #6a675f, accent brick #b3402a.
 **Fonts:** `@fontsource/lora` (headings and body text), `@fontsource/work-sans` (UI and labels).
@@ -157,6 +159,7 @@ All content is fictional. Prices are in naira (₦).
 
 ## entertainment
 **Name:** Reelhouse. A streaming and events discovery site, fictional.
+**Country:** United Kingdom (London). British English, prices in pounds (£), UK cities and venues (fictional).
 **Mood:** cinematic, dark, rich. Horizontal rows of posters, strong hero.
 **Colors:** background #0a0a0f, surface #15151d, text #f2f2f5, muted #9b9bab, accent crimson #e5383b.
 **Fonts:** `@fontsource/poppins` (headings and body).
@@ -171,7 +174,8 @@ All content is fictional. Prices are in naira (₦).
 **Fixed content:** `IMAGE-PROMPTS.md` in this site folder has a "Fixed content" section. Use those exact names, order, categories and genres in the data files, so the images match.
 
 ## personal
-**Name:** Dayo Bello. A writer and developer's personal site, fictional.
+**Name:** Jonas Keller. A writer and developer's personal site, fictional.
+**Country:** Switzerland (Zurich). British English, prices in Swiss francs (CHF) if any, the header clock shows Zurich time.
 **Mood:** text-first, human, a little playful. Paper-like background, one bright blue accent. Different from the portfolio site: more words, fewer big images.
 **Colors:** background #f5f3ee, surface #ffffff, text #111111, muted #666257, accent blue #2438e0.
 **Fonts:** `@fontsource/fraunces` (headings), `@fontsource/inter` (body).
@@ -187,6 +191,7 @@ All content is fictional. Prices are in naira (₦).
 
 ## wedding
 **Name:** Tola & Femi. A fictional wedding on 12 June 2027 in Lagos.
+**Country:** Nigeria (Lagos). Prices in naira (₦).
 **Mood:** romantic, soft, elegant. Ivory and sage with gold details. Script accents used lightly.
 **Colors:** background #fbf7f0, surface #ffffff, text #3a3a36, muted #7b7a70, sage #8a9a7b, gold #b8975a.
 **Fonts:** `@fontsource/great-vibes` (accents only), `@fontsource/playfair-display` (headings), `@fontsource/lato` (body).

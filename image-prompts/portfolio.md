@@ -1,4 +1,4 @@
-# Image prompts: Ada Okoro (Portfolio Website)
+# Image prompts: Lena Hartmann (Portfolio Website)
 
 For the owner. Claude Code: read only the "Fixed content" section (if there is one) and use it exactly.
 
@@ -15,14 +15,11 @@ The eight projects, in this order, with their discipline filter. `work-1.jpg` to
 7. Music streaming app (discipline: Mobile)
 8. Learning platform dashboard (discipline: Web)
 
-## How to use
-1. Start ONE new ChatGPT chat for this site. Paste the "Style" block first and say: "Remember this style for every image I ask for in this chat."
-2. Paste the prompts below one by one in the same chat, so the look stays the same.
-3. Download each image and save it as **JPG** with the exact file name shown. Put the files in `site-portfolio/public/images/`.
-4. Keep each file under about 400 KB so the site loads fast.
-5. If a result has text, a logo or a strange detail, ask for another try. Add: "no text, no logo, no watermark."
-6. Sizes: ask for landscape, portrait or square as shown. Exact pixels can differ. The site crops images to fit.
-7. People in these images are fictional. Check faces and hands before you use an image.
+## How to use (Google Flow)
+1. Make one Flow project for this site. Start every prompt with the "Style" block (Flow does not remember earlier prompts), so the look stays the same. Once you have a good image, you can also add it as a reference image for the rest.
+2. Set the aspect ratio in Flow's settings to the shape shown under each file name (landscape, portrait or square). The site crops images to fit.
+3. Make 2 to 4 results and pick one with no text, no logo, no strange detail. People in these images are fictional; check faces and hands.
+4. Download at 2K into `site-portfolio/public/images/`. Flow adds a suffix to the name (for example `hero_3621d954_2K.jpg`). Leave it, then ask Claude to "check portfolio images and rename them". Claude renames, resizes and checks them.
 
 ## Style (paste this first)
 
@@ -31,7 +28,7 @@ Dark, minimal product design visuals. Near-black background, lime (#c8f169) acce
 ## Images
 
 **portrait.jpg** (portrait 4:5)
-Moody portrait of a young Nigerian woman product designer in a dark studio, lime-green rim light, looking calmly at the camera. A fictional person.
+Moody portrait of a young German woman product designer in a dark Berlin studio, lime-green rim light, looking calmly at the camera. A fictional person.
 
 **work-1.jpg** (landscape 4:3)
 Fintech mobile app: a dark, minimal device mockup of a mobile banking app with a card and spending chart, on a near-black background with a soft lime-green glow. Abstract interface shapes, no readable text.

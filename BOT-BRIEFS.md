@@ -1,17 +1,18 @@
 # Bot briefs
 
 One section per bot. `/build bot <slug>` copies the section whose heading is `## <slug>` into the new bot's `BRIEF.md`.
-All content is fictional. Prices are in naira (₦), stored as integers in kobo.
+All content is fictional. Each brief has a **Country:** line: use that country's currency, timezone, spelling and names. Prices are stored as integers in the smallest unit (kobo, cents, pence, Rappen). Briefs without a Country line are international (no prices, UTC times).
 "Flows" are numbered. The first half (round up) are built in Phase 2 and the rest in Phase 3.
 Every bot says in `/start` that it is a demo.
 
 ## shop
 **Name:** ShopSprint. A small online shop inside Telegram, fictional.
+**Country:** United Kingdom. Prices in pounds (£), stored in pence, UK addresses and postcodes.
 **Purpose:** browse products, fill a cart, check out and track an order.
 **Users:** customers, and one admin (ids in `ADMIN_IDS`).
 **Commands:** `/start`, `/help`, `/shop`, `/cart`, `/orders`, `/track <id>`. Admin: `/addproduct`, `/allorders`, `/status <id> <status>`.
 **Catalog (use exactly these 12, prices are yours to choose):**
-- Fashion: Ankara tote bag, Canvas sneakers, Beaded bracelet, Linen shirt
+- Fashion: Waxed canvas tote bag, Canvas sneakers, Beaded bracelet, Linen shirt
 - Gadgets: Wireless earbuds, Power bank 20,000mAh, Phone stand, Smartwatch strap
 - Home: Scented candle, Ceramic mug, Throw pillow, Desk lamp
 **Flows:**
@@ -23,14 +24,15 @@ Every bot says in `/start` that it is a demo.
 6. Admin adds a product with a short guided chat, and sees all orders.
 **Data:** needs a database (products, carts, orders).
 **Rules:** no real payment. No product photos (use emoji and text).
-**Avatar (optional prompt for ChatGPT):** A flat, friendly shopping-bag icon with a paper-plane shape, orange and navy, rounded square, no text.
+**Avatar (optional prompt for Flow):** A flat, friendly shopping-bag icon with a paper-plane shape, orange and navy, rounded square, no text.
 
 ## booking
 **Name:** Slotly. Appointment booking for a fictional grooming studio.
+**Country:** United States (Brooklyn, New York). Prices in US dollars ($), stored in cents, timezone America/New_York, US English.
 **Purpose:** book, view, cancel and reschedule appointments.
 **Users:** clients, and one admin.
 **Commands:** `/start`, `/help`, `/book`, `/mybookings`, `/cancel`. Admin: `/today`, `/block <date> <time>`, `/closeday <date>`.
-**Services (use exactly these 5):** Haircut, Beard trim, Haircut and beard, Hair colouring, Kids cut. Durations are yours to choose.
+**Services (use exactly these 5):** Haircut, Beard trim, Haircut and beard, Hair coloring, Kids cut. Durations are yours to choose.
 **Studio hours:** Monday to Saturday, 10:00 to 18:00. Closed on Sunday. Slots every 30 minutes.
 **Flows:**
 1. Choose a service, then a stylist (or "Any stylist"). Use 3 fictional stylists.
@@ -44,6 +46,7 @@ Every bot says in `/start` that it is a demo.
 
 ## payments
 **Name:** PayDesk. Payment requests and receipts inside Telegram, fictional.
+**Country:** Nigeria. Prices in naira (₦), stored in kobo, timezone Africa/Lagos.
 **Purpose:** a merchant creates payment requests, payers pay, both get receipts.
 **Users:** payers, and merchants (ids in `ADMIN_IDS`).
 **Commands:** `/start`, `/help`, `/history`, `/receipt <id>`. Merchant: `/new`, `/invoices`, `/summary`, `/refund <id>`, `/cancel <id>`, `/seed`.
@@ -94,6 +97,7 @@ Every bot says in `/start` that it is a demo.
 
 ## support
 **Name:** HelpLoop. A customer support desk in Telegram, fictional.
+**Country:** Germany. Prices in euro (€) if any, timezone Europe/Berlin, British English replies.
 **Purpose:** users ask for help, admins answer, tickets are tracked.
 **Users:** customers, and support agents in an admin chat (`ADMIN_CHAT_ID`).
 **Commands:** `/start`, `/help`, `/faq`, `/ticket`, `/mytickets`. Agent: `/reply <id> <text>`, `/close <id>`, `/open`, `/stats`.
@@ -109,8 +113,9 @@ Every bot says in `/start` that it is a demo.
 
 ## reminders
 **Name:** Nudge. A personal reminder bot, fictional.
+**Country:** Switzerland.
 **Purpose:** set, list and snooze reminders in plain words.
-**Users:** anyone. Default timezone is Africa/Lagos.
+**Users:** anyone. Default timezone is Europe/Zurich.
 **Commands:** `/start`, `/help`, `/remind <when> <text>`, `/list`, `/delete <id>`, `/timezone <name>`.
 **Supported "when" formats (support exactly these and document them in `/help`):** `in 10m`, `in 2h`, `in 3d`, `today 18:30`, `tomorrow 9:00`, `daily 7:00`, `weekly mon 8:00`.
 **Flows:**
@@ -140,6 +145,7 @@ Every bot says in `/start` that it is a demo.
 
 ## tickets
 **Name:** GatePass. Event tickets with QR codes in Telegram, fictional.
+**Country:** Nigeria (Lagos). Prices in naira (₦), stored in kobo, timezone Africa/Lagos.
 **Purpose:** list events, sell tickets in demo mode, send QR tickets, check people in.
 **Users:** attendees, and organizers (`ADMIN_IDS`).
 **Commands:** `/start`, `/help`, `/events`, `/mytickets`. Organizer: `/verify <code>`, `/attendees <event id>`, `/addevent`.
@@ -159,13 +165,13 @@ Every bot says in `/start` that it is a demo.
 **Purpose:** play short quizzes and compete on a leaderboard.
 **Users:** players.
 **Commands:** `/start`, `/help`, `/play`, `/daily`, `/score`, `/leaderboard`, `/subscribe`, `/unsubscribe`.
-**Categories (use exactly these 4):** Nigerian history, Technology, Football, General knowledge.
+**Categories (use exactly these 4):** World history, Technology, Football, General knowledge.
 **Flows:**
 1. `/play` asks for a category, then sends 10 questions one after another as Telegram quiz polls (type `quiz`, with a correct answer and a short explanation). The next question comes after the previous one is answered or after a timeout.
 2. At the end the bot shows the score and a message based on the score.
 3. `/score` shows personal stats and the current streak of days played.
 4. `/leaderboard` shows the top 10 this week and all time.
-5. `/daily` gives one question of the day. Subscribers get it automatically at 09:00 Africa/Lagos.
+5. `/daily` gives one question of the day. Subscribers get it automatically at 09:00 UTC.
 **Question bank:** write 10 questions per category in `src/data/questions.js`. Write only questions you are fully sure about. No trick questions, no questions whose answer changes over time. Each has 4 options, one correct, and a one-line explanation. The owner will review them.
 **Data:** needs a database (scores, streaks, subscribers).
 **Avatar (optional):** A flat bee icon wearing a graduation cap, yellow and navy, rounded square, no text.

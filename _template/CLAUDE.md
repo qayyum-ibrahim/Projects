@@ -12,7 +12,7 @@ One of 13 demo websites for the owner's portfolio. It will appear in the owner's
 - `BRIEF.md` decides the name, mood, colors, fonts, pages, features and images.
 - Do not invent business facts, names, prices or copy that are not in `BRIEF.md`. If the brief is silent, write short, believable, fictional copy that fits the brief. Record it in `PROGRESS.md` under Decisions.
 - If `IMAGE-PROMPTS.md` exists, its "Fixed content" section is part of the brief. Use those exact names, order and categories in the data files, so the images match.
-- Never use real brand names, real logos, real people or real phone numbers. Use `.example` email domains and `+234 800 000 0000` style phone numbers.
+- Never use real brand names, real logos, real people or real phone numbers. Use `.example` email domains and fictional phone numbers in the brief's country format: US `+1 555 0100`, UK `+44 20 7946 0000`, Nigeria `+234 800 000 0000`, other countries the country code with zeros (`+49 30 0000 0000`, `+41 44 000 00 00`).
 - Put a small line in the footer: "Demo project. This is not a real business."
 
 ## Credit and ownership

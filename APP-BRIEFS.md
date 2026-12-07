@@ -2,7 +2,7 @@
 
 One section per app. `/build app <slug>` copies the section whose heading is `## <slug>` into the app's `BRIEF.md`.
 Each app is a one-page design showcase (Vite + React, plain CSS). It is not a working app. The screens are drawn in HTML and CSS inside device frames and grouped into flows with captions.
-All content is fictional. Prices are in naira (₦).
+All content is fictional. Each brief has a **Country:** line. Use that country's currency, number format, spelling (US or UK English) and names. Prices are in that currency (Nigeria: naira ₦). Briefs without a Country line are set in Nigeria.
 Every showcase page footer says: "Design concept. Not a live product."
 Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbered **Screens** list.
 
@@ -126,21 +126,22 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 
 ## health
 **Name:** Clinova. Telehealth for everyday care, fictional.
+**Country:** Germany (Berlin). Prices in euro (€), British English UI copy, German names.
 **Device:** phone (390x844 frame).
-**Pitch:** Seeing a doctor can take a full day of traffic and waiting; Clinova checks symptoms, books a doctor and runs the consult by video.
+**Pitch:** Getting a GP appointment can take weeks and a morning in the waiting room; Clinova checks symptoms, books a doctor and runs the consult by video.
 **Mood:** calm, clean and reassuring. Off-white with soft teal and pale lilac, large soft corners, airy spacing, an elegant serif for headings.
 **Colors:** background #f7f9f8, surface #ffffff, text #17302e, muted #6b7f7c, accent teal #1a9e8f, lilac #b9a7f0, alert coral #ef6f5e.
 **Fonts:** `@fontsource/instrument-serif` (headings), `@fontsource/plus-jakarta-sans` (body).
 **Screens:**
-1. Home: "Good morning, Funmi", quick actions (Check symptoms, Book doctor, Prescriptions, Records), next appointment card.
+1. Home: "Good morning, Mia", quick actions (Check symptoms, Book doctor, Prescriptions, Records), next appointment card.
 2. Symptom check: chat-style questions, chips for "Headache", "Fever", "3 days", body diagram in SVG.
 3. Symptom result: "Likely a common viral fever. See a GP within 24 hours", with red-flag list and "Book a GP" button.
-4. Choose doctor: Dr. Kemi Adebayo (GP, 9 yrs, 4.9), Dr. Musa Ibrahim (GP, 6 yrs, 4.8), fee ₦7,500, next slots.
-5. Book slot: date strip, times 10:30, 11:00, 11:30, video or audio, pay ₦7,500.
-6. Waiting room: "Dr. Adebayo will join in 2 min", connection check, notes field.
+4. Choose doctor: Dr. Katrin Vogel (GP, 9 yrs, 4.9), Dr. Jonas Richter (GP, 6 yrs, 4.8), fee €39, next slots.
+5. Book slot: date strip, times 10:30, 11:00, 11:30, video or audio, pay €39.
+6. Waiting room: "Dr. Vogel will join in 2 min", connection check, notes field.
 7. Video consult: full-screen call UI drawn in CSS, doctor tile with initials, self view, mute, camera, end, chat.
-8. Prescription: Paracetamol 500 mg, 2 tablets 3 times daily, 3 days; partner pharmacy list with delivery ₦1,000.
-9. Records: timeline of visits, lab results (Malaria RDT: negative, 12 Nov), blood group O+, allergies.
+8. Prescription: Ibuprofen 400 mg, 1 tablet 3 times daily with food, 3 days; partner pharmacy list with delivery €3.90.
+9. Records: timeline of visits, lab results (Blood count: normal, 12 Nov), blood group O+, allergies.
 10. Visit summary: doctor's notes, diagnosis, follow-up in 5 days, "Share PDF".
 **Flows:**
 - Check first (1, 2, 3): answer a few questions and get clear advice on what to do next.
@@ -156,19 +157,20 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 
 ## habits
 **Name:** Tallyfire. Habit and fitness streaks with friends, fictional.
+**Country:** United States. US English, miles and US date format.
 **Device:** phone (390x844 frame).
 **Pitch:** Most people quit a new habit in the second week; Tallyfire keeps the fire going with daily check-ins, clear stats and friendly challenges.
 **Mood:** dark and energetic. Charcoal with a flame gradient (coral to amber), chunky progress rings, bold numbers, small bursts of motion.
 **Colors:** background #121214, surface #1e1e22, text #f6f4f1, muted #9a97a0, accent flame coral #ff5e3a, amber #ffb224, cool mint #4fd1c5.
 **Fonts:** `@fontsource/lexend` (headings), `@fontsource/outfit` (body).
 **Screens:**
-1. Today: date, flame icon with 23-day streak, habit list with rings (Drink 2L water, 30 min walk, Read 10 pages, No sugar).
+1. Today: date, flame icon with 23-day streak, habit list with rings (Drink 64 oz water, 30 min walk, Read 10 pages, No sugar).
 2. Check-in: tap a habit to fill the ring, "+1" burst, "4 of 5 done today".
-3. New habit: name "Morning push-ups", target 20 reps, days Mon to Sat, reminder 6:30 am, colour pick.
+3. New habit: name "Morning push-ups", target 20 reps, days Mon to Sat, reminder 6:30 am, color pick.
 4. Habit detail: 23-day streak, best 41, month heatmap grid, completion 87%.
 5. Stats: weekly bar chart, total check-ins 412, best day Tuesday, steps average 7,840.
-6. Workout log: 5 km run, 31:12, pace 6:14 per km, calories 380, simple SVG route shape.
-7. Friends: list with streaks (Ada 54, Tobi 19, Zainab 33), "Nudge" button.
+6. Workout log: 3.1 mi run, 31:12, pace 10:03 per mile, calories 380, simple SVG route shape.
+7. Friends: list with streaks (Maya 54, Jordan 19, Priya 33), "Nudge" button.
 8. Challenge: "10K steps for 14 days", 6 friends, leaderboard, day 9 of 14, entry free.
 9. Streak saved: "Streak freeze used. Your 23-day streak is safe."
 10. Milestone: badge "30 days", share card with the flame and the number.
@@ -216,13 +218,14 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 
 ## wallet
 **Name:** Stillvault. A calm self-custody crypto wallet, fictional and simulated (no real assets, no real keys).
+**Country:** Switzerland (Zug). Balances in Swiss francs (CHF), British English.
 **Device:** phone (390x844 frame).
 **Pitch:** Crypto wallets feel risky and confusing; Stillvault keeps your keys on your phone and makes sending, swapping and backing up clear and calm.
 **Mood:** dark, quiet and secure. Deep blue-black with frosted glass cards, silver lines and a mint accent. Thin strokes, generous space, no hype.
 **Colors:** background #0a0f1a, surface #131b2b, text #e8edf5, muted #8693a8, accent mint #5ef2c2, silver #c3ccd9, warning amber #f5b14c.
 **Fonts:** `@fontsource/manrope` (headings and body), `@fontsource/ibm-plex-mono` (addresses and amounts).
 **Screens:**
-1. Home: total balance $1,284.50 (about ₦2,050,000), token list (USDT 820.00, BTC 0.0041, ETH 0.052, SOL 1.9) with small sparklines.
+1. Home: total balance CHF 1,136.40 (about $1,284.50), token list (USDT 820.00, BTC 0.0041, ETH 0.052, SOL 1.9) with small sparklines.
 2. Token detail: USDT, balance 820.00, 7-day line chart, Send, Receive, Swap buttons.
 3. Send: to address "0x7a3F…c91E", amount 120 USDT, network Tron (TRC-20), fee 1.00 USDT, review button.
 4. Confirm send: summary, "Hold to confirm" ring, warning "Sends cannot be reversed".
@@ -245,36 +248,38 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 **Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG). Token icons are simple SVG circles with letters, not real logos. Addresses and phrases are fake; the page says the wallet is simulated.
 
 ## campus
-**Name:** Lectro. A student app for Nigerian universities, fictional.
+**Name:** Lectro. A student app for UK universities, fictional.
+**Country:** United Kingdom. British English, UK degree terms (modules, credits, terms, degree classes).
 **Device:** phone (390x844 frame).
-**Pitch:** Timetables, past questions and course rep messages are scattered across WhatsApp groups and notice boards; Lectro puts a student's whole semester in one app.
+**Pitch:** Timetables, past papers and course rep messages are scattered across group chats, emails and the student portal; Lectro puts a student's whole semester in one app.
 **Mood:** bright, studious and fresh. Paper white with a faint notebook grid, royal blue and highlighter yellow, sticky-note cards with a slight tilt.
 **Colors:** background #fafbff, surface #ffffff, text #141a33, muted #5f6787, accent royal blue #2747d6, highlighter yellow #ffe14d, mint #39c491.
 **Fonts:** `@fontsource/poppins` (headings), `@fontsource/urbanist` (body).
 **Screens:**
-1. Today: "200L Computer Science, Harmattan semester", next class CSC 201 at 10:00 in LT 2, two announcements.
-2. Timetable: week grid Mon to Fri with colour blocks (CSC 201, MTH 207, GST 211, PHY 205), venue under each.
-3. Past questions: course list with years, CSC 201 2019 to 2024, download size, "Answers by seniors" tag.
-4. Past question viewer: question paper drawn as a page, Question 3 highlighted, "Show worked answer".
-5. Course rep board: posts from "CSC 200L Rep, Ifeanyi", "MTH 207 test moved to Thursday, 2 pm, ETF hall", read count.
-6. Campus news: cards (SUG elections next week, Library open till 10 pm in exam period, Faculty week events).
-7. GPA calculator: courses with units and grades, CGPA 4.21 on a 5.0 scale, "Second Class Upper" badge.
-8. Course detail: CSC 201, 3 units, lecturer Dr. A. Okafor, materials, test dates, attendance 11 of 13.
+1. Today: "Year 2 Computer Science, Autumn term", next lecture COMP201 at 10:00 in Lecture Theatre 2, two announcements.
+2. Timetable: week grid Mon to Fri with colour blocks (COMP201, MATH207, COMP211, PHYS205), room under each.
+3. Past papers: module list with years, COMP201 2019 to 2024, download size, "Answers by final-years" tag.
+4. Past paper viewer: question paper drawn as a page, Question 3 highlighted, "Show worked answer".
+5. Course rep board: posts from "Year 2 CS Rep, Ellie", "MATH207 class test moved to Thursday, 2 pm, Hall B", read count.
+6. Campus news: cards (Students' Union elections next week, Library open 24/7 in exam period, Careers fair on Wednesday).
+7. Grade tracker: modules with credits and marks, weighted average 66%, "On track for a 2:1" badge.
+8. Module detail: COMP201, 15 credits, lecturer Dr. A. Patel, materials, assessment dates, attendance 11 of 13.
 9. Exam countdown: "First paper in 12 days", exam timetable list, study plan checklist.
 **Flows:**
 - Plan the week (1, 2, 8): see today's classes, the full timetable and each course's details.
-- Study smarter (3, 4, 9): past questions with worked answers, and a countdown to exams.
-- Stay informed and on track (5, 6, 7): rep announcements, campus news and a live GPA.
+- Study smarter (3, 4, 9): past papers with worked answers, and a countdown to exams.
+- Stay informed and on track (5, 6, 7): rep announcements, campus news and a live grade average.
 **Highlights:**
 - Timetable with venues and reminders.
-- Past questions with worked answers.
+- Past papers with worked answers.
 - Course rep announcement board.
-- GPA and CGPA calculator on the 5-point scale.
+- Grade tracker with the expected degree class.
 - Exam countdown and study checklist.
 **Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG). The university is unnamed or fictional.
 
 ## fleet
 **Name:** Fleetline. A web dashboard for running a delivery fleet, fictional.
+**Country:** Netherlands (Amsterdam). Prices in euro (€), British English UI copy, riders on e-bikes.
 **Device:** desktop (1440x900 browser frame).
 **Pitch:** Dispatchers juggle riders, orders and phone calls all day; Fleetline shows every rider on a live map and assigns orders in a click.
 **Mood:** serious, dense and calm, like an operations room. Light grey workspace with a navy sidebar, signal teal and amber status colours, tight data tables.
@@ -282,14 +287,14 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 **Fonts:** `@fontsource/ibm-plex-sans` (UI), `@fontsource/ibm-plex-mono` (ids, times and numbers).
 **Screens:**
 1. Overview: KPI tiles (Orders today 1,284, On time 94.2%, Active riders 86, Avg delivery 31 min), orders-by-hour chart, alerts panel.
-2. Live map: drawn SVG map of Lagos Mainland and Island with roads and the Third Mainland Bridge, rider dots coloured by status, side list of riders.
-3. Rider panel: rider Sola K., bike LND-482-KJ, 3 active orders, battery 64%, today 18 drops, ₦14,400 earned, route on the map.
-4. Orders table: 20 rows (FL-30418, pickup Yaba, drop Ikoyi, status, ETA, rider), filters and search.
+2. Live map: drawn SVG map of central Amsterdam with the canal rings and the IJ, rider dots coloured by status, side list of riders.
+3. Rider panel: rider Daan K., e-bike EB-482, 3 active orders, battery 64%, today 18 drops, €86.40 earned, route on the map.
+4. Orders table: 20 rows (FL-30418, pickup De Pijp, drop Jordaan, status, ETA, rider), filters and search.
 5. Dispatch: unassigned order FL-30422 with 3 suggested riders by distance and load, "Assign" button.
-6. Order detail: timeline Created 12:04, Picked 12:19, Delayed 12:40 (traffic on Ikorodu Road), customer contact, proof of delivery.
+6. Order detail: timeline Created 12:04, Picked 12:19, Delayed 12:40 (bridge open on the Amstel), customer contact, proof of delivery.
 7. Riders: table with shift, rating, on-time %, status (Online, Break, Offline), add rider button.
 8. Analytics: weekly deliveries bar chart, on-time trend line, heatmap of busy zones, top 5 riders.
-9. Zones and pricing: drawn zone map (Zone A to E), base fee ₦1,500, ₦250 per km, surge rules.
+9. Zones and pricing: drawn zone map (Zone A to E), base fee €3.50, €0.60 per km, surge rules.
 **Flows:**
 - Watch the fleet (1, 2, 3): see the whole operation and any rider's day at a glance.
 - Move orders fast (4, 5, 6): filter orders, assign the best rider and follow each delivery.

@@ -29,7 +29,7 @@ One of 10 demo Telegram bots for the owner's portfolio. It will appear in the ow
 ## Data
 - Use a small store layer in `src/store/`. It has two implementations behind the same functions: in-memory (used when `MONGODB_URI` is not set, so the bot runs locally with no setup) and MongoDB (used when it is set).
 - Only bots whose brief says "needs a database" need the MongoDB version to be complete.
-- Money is stored as integers in kobo and shown in ₦ with thousand separators.
+- Money is stored as integers in the smallest unit of the brief's currency (kobo, cents, pence, Rappen) and shown in that currency (₦, $, £, €, CHF) with thousand separators.
 - Create MongoDB indexes at startup where the brief needs uniqueness (for example one booking per slot).
 
 ## Quality bar

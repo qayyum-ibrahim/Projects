@@ -13,7 +13,7 @@ One of 10 app design concepts for the owner's portfolio. It appears in the owner
 - `BRIEF.md` decides the name, device, pitch, mood, colors, fonts, screens, flows and highlights.
 - Draw every screen listed under Screens, in that order. Do not add screens that are not in the brief.
 - If the brief is silent on a detail, choose believable fictional content that fits. Record it in `PROGRESS.md` under Decisions.
-- Never use real brand names, real logos, real people or real phone numbers. Use `.example` email domains and `+234 800 000 0000` style numbers. Avatars are initials or SVG shapes. Maps are SVG.
+- Never use real brand names, real logos, real people or real phone numbers. Use `.example` email domains and fictional phone numbers in the brief's country format: US `+1 555 0100`, UK `+44 20 7946 0000`, Nigeria `+234 800 000 0000`, other countries the country code with zeros. Avatars are initials or SVG shapes. Maps are SVG.
 - Footer line: "Design concept. Not a live product."
 
 ## Credit and ownership
@@ -45,7 +45,7 @@ The page around the screens uses a neutral presentation style that suits the app
 
 ## Design quality bar
 - Follow Mood, Colors and Fonts in `BRIEF.md` closely. This app must not look like the owner's other apps.
-- Real UI detail: tab bars, headers, badges, empty and success states where the brief lists them, charts drawn with SVG, numbers formatted in ₦ with thousand separators.
+- Real UI detail: tab bars, headers, badges, empty and success states where the brief lists them, charts drawn with SVG, money in the brief's currency (₦, $, £, €, CHF) with thousand separators.
 - Text inside screens is real text (not images), at real sizes (body 15 to 17px at screen scale).
 - The presentation page is responsive: check 360px, 768px, 1280px and 1920px. Nothing overflows the viewport sideways except the intended scroll rows.
 - Small entrance animations as sections enter the view. Respect `prefers-reduced-motion`.
