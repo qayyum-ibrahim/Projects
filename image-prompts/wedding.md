@@ -1,4 +1,4 @@
-# Image prompts: Tola & Femi (Wedding Website)
+# Image prompts: Amelia & James (Wedding Website)
 
 For the owner. Claude Code: read only the "Fixed content" section (if there is one) and use it exactly.
 
@@ -24,7 +24,7 @@ Romantic wedding photography. Ivory, sage green and soft gold, warm natural ligh
 ## Images
 
 **hero.jpg** (landscape 16:9)
-A couple seen from behind walking hand in hand down a garden path lined with sage greenery and white flowers at golden hour. Space at the top for text.
+A couple seen from behind walking hand in hand down a Tuscan garden path lined with cypress trees, sage greenery and white flowers at golden hour. Space at the top for text.
 
 **story-1.jpg** (landscape 4:3)
 We met: a coffee shop table with two cups and a notebook, warm light, no faces.
@@ -63,7 +63,7 @@ A wedding dress detail: lace sleeve and a gold bracelet on a wrist.
 A couple holding hands, seen from behind, walking toward a garden gate.
 
 **venue.jpg** (landscape 3:2)
-A garden wedding venue in Lagos with white drapes, sage greenery, round tables and string lights at golden hour. No people.
+A Tuscan villa garden set for a wedding: cypress trees, stone walls, white drapes, sage greenery, round tables and string lights at golden hour. No people.
 
 ## Checklist
 - [ ] 14 images in total. You can add them in groups. Missing ones show a styled placeholder.

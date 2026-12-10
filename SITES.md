@@ -18,7 +18,7 @@ All brands, people, addresses and prices are fictional demo content.
 | 10 | blog | The Margin Notes | Blog Website | not started | | no |
 | 11 | entertainment | Reelhouse | Entertainment Website | not started | | no |
 | 12 | personal | Jonas Keller | Personal Website | not started | | no |
-| 13 | wedding | Tola & Femi | Wedding Website | not started | | no |
+| 13 | wedding | Amelia & James | Wedding Website | not started | | no |
 
 Status values: not started, in progress, done.
 

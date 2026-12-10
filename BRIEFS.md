@@ -190,8 +190,8 @@ All content is fictional. Each brief has a **Country:** line. Use that country's
 **Images:** `portrait.jpg` only.
 
 ## wedding
-**Name:** Tola & Femi. A fictional wedding on 12 June 2027 in Lagos.
-**Country:** Nigeria (Lagos). Prices in naira (₦).
+**Name:** Amelia & James. A fictional destination wedding on 12 June 2027 at a villa in Tuscany, for a couple from London.
+**Country:** Italy (Tuscany), with guests travelling from the United Kingdom. British English, prices in euro (€), travel notes cover flights from London to Florence or Pisa.
 **Mood:** romantic, soft, elegant. Ivory and sage with gold details. Script accents used lightly.
 **Colors:** background #fbf7f0, surface #ffffff, text #3a3a36, muted #7b7a70, sage #8a9a7b, gold #b8975a.
 **Fonts:** `@fontsource/great-vibes` (accents only), `@fontsource/playfair-display` (headings), `@fontsource/lato` (body).

@@ -66,29 +66,30 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 **Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG). Food is shown with simple SVG bowls and plates, not photos.
 
 ## artisans
-**Name:** OgaFix. Book verified artisans for home repairs, fictional, in Lagos and Abuja.
+**Name:** Fixfolk. Book checked local tradespeople for home repairs, fictional, in Manchester and Leeds.
+**Country:** United Kingdom (Manchester). Prices in pounds (£), British English, UK addresses and postcodes.
 **Device:** phone (390x844 frame).
-**Pitch:** Finding a plumber or electrician you can trust is hard; OgaFix shows verified artisans, fixed quotes and live job tracking.
+**Pitch:** Finding a plumber or electrician you can trust is hard; Fixfolk shows checked tradespeople, fixed quotes and live job tracking.
 **Mood:** practical and solid, like a good toolbox. Light grey with workwear orange and charcoal. Square-ish cards (6px radius), clear icons, strong labels.
 **Colors:** background #f1f2f4, surface #ffffff, text #1c1f24, muted #646b75, accent orange #f26a1b, charcoal #2b3038, verified blue #2266d8.
 **Fonts:** `@fontsource/space-grotesk` (headings), `@fontsource/inter` (body).
 **Screens:**
-1. Home: "What needs fixing?", service grid (Plumbing, Electrical, AC repair, Carpentry, Painting, Generator), "Recent jobs" strip.
-2. Describe job: AC repair, "Split unit not cooling, makes noise", photo slots drawn as dashed boxes, address in Lekki Phase 1.
-3. Artisans list: 4 artisans with verified badge, rating, jobs done, distance, "from ₦8,000" (Emeka O., 4.9, 312 jobs).
-4. Artisan profile: ID and trade test verified, skills, reviews, response time 12 min, "Request quote".
-5. Quotes: 3 quotes side by side (₦18,500, ₦22,000, ₦15,000) with what each includes and arrival time.
-6. Booking confirmed: Emeka O., Saturday 10:00 am, job code OF-2290, payment held until done.
+1. Home: "What needs fixing?", service grid (Plumbing, Electrical, Boiler repair, Carpentry, Painting, Locksmith), "Recent jobs" strip.
+2. Describe job: Boiler repair, "No hot water, boiler makes a banging noise", photo slots drawn as dashed boxes, address in Chorlton, Manchester M21.
+3. Tradespeople list: 4 tradespeople with a checked badge, rating, jobs done, distance, "from £45" (Daniel R., 4.9, 312 jobs).
+4. Tradesperson profile: ID and qualifications checked, skills, reviews, response time 12 min, "Request quote".
+5. Quotes: 3 quotes side by side (£120, £145, £98) with what each includes and arrival time.
+6. Booking confirmed: Daniel R., Saturday 10:00 am, job code FF-2290, payment held until done.
 7. Job tracking: steps On the way, Arrived, Working, Done; SVG map with ETA 14 min; call and chat buttons.
-8. Chat: short thread about the gas refill, extra part ₦6,000 added to the bill for approval.
-9. Pay and release: total ₦24,500, "Release payment" button, 7-day work guarantee note.
-10. Rate artisan: stars, tags (On time, Neat work, Fair price), written review.
+8. Chat: short thread about a worn pressure valve, extra part £38 added to the bill for approval.
+9. Pay and release: total £158, "Release payment" button, 7-day work guarantee note.
+10. Rate tradesperson: stars, tags (On time, Neat work, Fair price), written review.
 **Flows:**
-- Find the right person (1, 2, 3, 4): describe the problem and compare verified artisans.
+- Find the right person (1, 2, 3, 4): describe the problem and compare checked tradespeople.
 - Get a fair price (5, 6): compare quotes before anyone shows up.
 - Job day (7, 8, 9, 10): track arrival, approve extra costs in chat, pay only when the job is done.
 **Highlights:**
-- ID and trade-test verified artisans.
+- ID and qualification-checked tradespeople.
 - Compare quotes before booking.
 - Payment held until the job is done.
 - Extra costs need your approval in the app.
@@ -187,34 +188,35 @@ Fonts are `@fontsource` packages. Screen numbers in **Flows** refer to the numbe
 **Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG).
 
 ## language
-**Name:** SpeakHome. Learn Yoruba, Igbo or Hausa, fictional.
+**Name:** SpeakHome. Learn your family's language: Spanish, Vietnamese or Tagalog, fictional.
+**Country:** United States. US English UI copy, US date format.
 **Device:** phone (390x844 frame).
-**Pitch:** Many young Nigerians at home and abroad understand their parents' language but cannot speak it; SpeakHome teaches it in short daily lessons with real tone practice.
-**Mood:** warm, playful and cultural. Cream background with indigo (adire blue) and leaf green, soft rounded cards, simple adire-style SVG patterns as borders.
+**Pitch:** Many kids of immigrant families in the US understand their parents' language but cannot speak it; SpeakHome teaches it in short daily lessons with real pronunciation and tone practice.
+**Mood:** warm, playful and cultural. Cream background with indigo and leaf green, soft rounded cards, simple woven-pattern SVG borders.
 **Colors:** background #fdf7ee, surface #ffffff, text #1f1d3a, muted #6f6c86, accent indigo #3b3fa8, leaf green #3fa65b, sunset orange #f08a3c.
 **Fonts:** `@fontsource/fraunces` (headings), `@fontsource/nunito` (body).
 **Screens:**
-1. Pick a language: three cards Yoruba, Igbo, Hausa with a greeting on each (Ẹ káàárọ̀, Ụtụtụ ọma, Ina kwana).
+1. Pick a language: three cards Spanish, Vietnamese, Tagalog with a greeting on each (Buenos días, Xin chào, Magandang umaga).
 2. Goal: "Why are you learning?" (Talk with family, Travel, Culture), daily goal 5, 10 or 15 min.
-3. Path: unit map with lessons as nodes (Greetings, Family, Market, Food, Numbers), unit 2 in progress.
-4. Lesson: "How do you say 'Thank you'?", 4 answer tiles, Yoruba "Ẹ ṣé", progress bar 6 of 12.
-5. Tone practice: word "ọkọ" with three tone curves drawn in SVG (husband, hoe, vehicle), "Hold to speak", pitch line.
+3. Path: unit map with lessons as nodes (Greetings, Family, Market, Food, Numbers), unit 2 in progress. Vietnamese is the chosen language from here on.
+4. Lesson: "How do you say 'Thank you'?", 4 answer tiles, Vietnamese "Cảm ơn", progress bar 6 of 12.
+5. Tone practice: the syllable "ma" with three tone curves drawn in SVG (ma: ghost, má: mother, mà: but), "Hold to speak", pitch line.
 6. Pronunciation result: 82% match, tone 2 needs work, replay and try again.
 7. Lesson done: +40 XP, 12-day streak, "You learned 8 new words".
 8. Phrasebook: categories (Greetings, Market, Respect, Food) with phrases, audio buttons, saved stars.
-9. Market phrase card: "How much is this?" → "Ẹ̀ló ni èyí?", tip "Add 'sir' or 'ma' to show respect".
+9. Market phrase card: "How much is this?" → "Cái này bao nhiêu tiền?", tip "Add 'ạ' at the end when you speak to an elder".
 10. Profile: 12-day streak, 340 words, weekly goal calendar, level "Can greet elders".
 **Flows:**
 - Get started (1, 2, 3): choose a language and a goal, then see the path ahead.
 - Learn and speak (4, 5, 6, 7): short lessons plus real tone practice with feedback.
 - Use it today (8, 9, 10): a phrasebook for the market and family calls, and progress you can see.
 **Highlights:**
-- Yoruba, Igbo and Hausa.
+- Spanish, Vietnamese and Tagalog.
 - Tone practice with a visual pitch line.
 - Short daily lessons and streaks.
 - Phrasebook with respect and culture tips.
 - Lessons built around family, market and food.
-**Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG). Use correct tone marks in all Yoruba, Igbo and Hausa text.
+**Images:** none. Everything is drawn with HTML, CSS and inline SVG (avatars are initials or SVG shapes, maps are SVG). Use correct accents and tone marks in all Spanish, Vietnamese and Tagalog text.
 
 ## wallet
 **Name:** Stillvault. A calm self-custody crypto wallet, fictional and simulated (no real assets, no real keys).
