@@ -7,7 +7,7 @@ Each app is a one-page design showcase (screens drawn in HTML/CSS inside device 
 |---|------|----------------|------|--------|----------|------------|
 | 1 | savings | CirclePot | Savings App | done | https://app-savings-nu.vercel.app/ | yes |
 | 2 | food | Bukka Run | Food Delivery App | done | https://app-food-liart.vercel.app | yes |
-| 3 | artisans | Fixfolk | Home Services App | not started | | no |
+| 3 | artisans | Fixfolk | Home Services App | in progress | | no |
 | 4 | power | LightDey | Power Tracker App | not started | | no |
 | 5 | health | Clinova | Telehealth App | not started | | no |
 | 6 | habits | Tallyfire | Habit Tracker App | not started | | no |
