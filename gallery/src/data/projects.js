@@ -80,6 +80,13 @@ const projects = [
     category: 'apps',
     liveUrl: 'https://app-savings-nu.vercel.app/',
   },
+  {
+    id: 'bukka-run',
+    title: 'Bukka Run',
+    type: 'Food Delivery App',
+    category: 'apps',
+    liveUrl: 'https://app-food-liart.vercel.app',
+  },
 ]
 
 export default projects
