@@ -10,7 +10,7 @@ Each app is a one-page design showcase (screens drawn in HTML/CSS inside device 
 | 3 | artisans | Fixfolk | Home Services App | done | https://app-artisans-nine.vercel.app | yes |
 | 4 | power | LightDey | Power Tracker App | done | https://app-power-cyan.vercel.app | yes |
 | 5 | health | Clinova | Telehealth App | done | https://app-health-ivory.vercel.app | yes |
-| 6 | habits | Tallyfire | Habit Tracker App | not started | | no |
+| 6 | habits | Tallyfire | Habit Tracker App | in progress | | no |
 | 7 | language | SpeakHome | Language Learning App | not started | | no |
 | 8 | wallet | Stillvault | Crypto Wallet App | not started | | no |
 | 9 | campus | Lectro | Campus App | not started | | no |
