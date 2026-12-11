@@ -101,6 +101,13 @@ const projects = [
     category: 'apps',
     liveUrl: 'https://app-power-cyan.vercel.app',
   },
+  {
+    id: 'clinova',
+    title: 'Clinova',
+    type: 'Telehealth App',
+    category: 'apps',
+    liveUrl: 'https://app-health-ivory.vercel.app',
+  },
 ]
 
 export default projects
