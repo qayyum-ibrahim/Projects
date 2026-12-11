@@ -94,6 +94,13 @@ const projects = [
     category: 'apps',
     liveUrl: 'https://app-artisans-nine.vercel.app',
   },
+  {
+    id: 'lightdey',
+    title: 'LightDey',
+    type: 'Power Tracker App',
+    category: 'apps',
+    liveUrl: 'https://app-power-cyan.vercel.app',
+  },
 ]
 
 export default projects
